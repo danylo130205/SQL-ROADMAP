@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SqlDialectMappings">
+    <file url="file://$PROJECT_DIR$/Nivel Básico/Modulo 2/Creacion_Modificacion_BD_TABLAS_DATOS.sql" dialect="TSQL" />
+    <file url="file://$PROJECT_DIR$/Nivel Básico/Modulo 2/Query.sql" dialect="TSQL" />
+  </component>
+</project>

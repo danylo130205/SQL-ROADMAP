@@ -12,12 +12,10 @@ Repositorio dedicado al aprendizaje de SQL desde nivel básico hasta avanzado ut
 * Utilizar funciones analíticas y Window Functions.
 * Administrar usuarios, permisos y respaldos.
 * Integrar bases de datos con Python.
-* Comparar implementaciones entre PostgreSQL y SQL Server.
 
 ## Tecnologías
 
 * Docker
-* PostgreSQL
 * SQL Server
 * DataGrip
 * Python
@@ -29,15 +27,21 @@ Cada módulo contiene ejemplos implementados tanto en PostgreSQL como en SQL Ser
 
 ## Motores soportados
 
-* PostgreSQL
 * SQL Server 2022
 
 ## Levantar el entorno
 
 ```bash
+cd docker
+```
+```bash
 docker compose up -d
 ```
 
+## Apagar el entorno
+```bash
+docker compose down
+```
 ## Objetivo final
 
 Desarrollar habilidades sólidas en SQL orientadas a análisis de datos, ingeniería de datos y desarrollo backend.
