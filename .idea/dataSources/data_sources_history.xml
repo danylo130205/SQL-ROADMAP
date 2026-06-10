@@ -18,7 +18,10 @@
             <node kind="database" qname="UDEMY">
               <node kind="schema" qname="schema_name" />
             </node>
-            <node kind="database" qname="master" />
+            <node kind="database">
+              <name qname="BCP" />
+              <name qname="master" />
+            </node>
           </node>
         </introspection-scope>
       </schema-mapping>

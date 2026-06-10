@@ -16,8 +16,8 @@
               <node kind="schema" qname="schema_name" />
             </node>
             <node kind="database">
-              <name qname="master" />
               <name qname="BCP" />
+              <name qname="master" />
             </node>
           </node>
         </introspection-scope>

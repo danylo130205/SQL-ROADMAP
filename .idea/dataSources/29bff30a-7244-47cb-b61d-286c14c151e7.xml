@@ -5,19 +5,28 @@
       <EngineVersion>enterprise</EngineVersion>
       <ServerVersion>16.0.4260</ServerVersion>
     </root>
-    <database id="2" parent="1" name="BCP">
-      <AssembliesChecksum>23780050</AssembliesChecksum>
+    <database id="2" parent="1" name="master">
+      <AssembliesChecksum>23779786</AssembliesChecksum>
+      <Current>1</Current>
       <FileGroupsChecksum>2580033660301081</FileGroupsChecksum>
       <Fingerprint>1.37717/00000000-0000-0000-0000-000000000000@5a9f92ca059b</Fingerprint>
-      <Grants>6|database||1|connect|G
-6|database||0|view any column encryption key definition|G
-6|database||0|view any column master key definition|G</Grants>
-      <ObjectId>6</ObjectId>
-      <PermissionsCheckSum>3196235284</PermissionsCheckSum>
-      <RolesChecksum>2074694053321</RolesChecksum>
+      <ObjectId>1</ObjectId>
+      <RolesChecksum>2074821529194</RolesChecksum>
       <CollationName>SQL_Latin1_General_CP1_CI_AS</CollationName>
     </database>
-    <database id="3" parent="1" name="UDEMY">
+    <database id="3" parent="1" name="tempdb">
+      <ObjectId>2</ObjectId>
+      <CollationName>SQL_Latin1_General_CP1_CI_AS</CollationName>
+    </database>
+    <database id="4" parent="1" name="model">
+      <ObjectId>3</ObjectId>
+      <CollationName>SQL_Latin1_General_CP1_CI_AS</CollationName>
+    </database>
+    <database id="5" parent="1" name="msdb">
+      <ObjectId>4</ObjectId>
+      <CollationName>SQL_Latin1_General_CP1_CI_AS</CollationName>
+    </database>
+    <database id="6" parent="1" name="UDEMY">
       <AssembliesChecksum>23780050</AssembliesChecksum>
       <FileGroupsChecksum>2580033660301081</FileGroupsChecksum>
       <Fingerprint>1.37717/00000000-0000-0000-0000-000000000000@5a9f92ca059b</Fingerprint>
@@ -29,25 +38,16 @@
       <RolesChecksum>2074687646240</RolesChecksum>
       <CollationName>SQL_Latin1_General_CP1_CI_AS</CollationName>
     </database>
-    <database id="4" parent="1" name="master">
-      <AssembliesChecksum>23779786</AssembliesChecksum>
-      <Current>1</Current>
+    <database id="7" parent="1" name="BCP">
+      <AssembliesChecksum>23780050</AssembliesChecksum>
       <FileGroupsChecksum>2580033660301081</FileGroupsChecksum>
       <Fingerprint>1.37717/00000000-0000-0000-0000-000000000000@5a9f92ca059b</Fingerprint>
-      <ObjectId>1</ObjectId>
-      <RolesChecksum>2074821529194</RolesChecksum>
-      <CollationName>SQL_Latin1_General_CP1_CI_AS</CollationName>
-    </database>
-    <database id="5" parent="1" name="model">
-      <ObjectId>3</ObjectId>
-      <CollationName>SQL_Latin1_General_CP1_CI_AS</CollationName>
-    </database>
-    <database id="6" parent="1" name="msdb">
-      <ObjectId>4</ObjectId>
-      <CollationName>SQL_Latin1_General_CP1_CI_AS</CollationName>
-    </database>
-    <database id="7" parent="1" name="tempdb">
-      <ObjectId>2</ObjectId>
+      <Grants>6|database||1|connect|G
+6|database||0|view any column encryption key definition|G
+6|database||0|view any column master key definition|G</Grants>
+      <ObjectId>6</ObjectId>
+      <PermissionsCheckSum>3196235284</PermissionsCheckSum>
+      <RolesChecksum>2074694053321</RolesChecksum>
       <CollationName>SQL_Latin1_General_CP1_CI_AS</CollationName>
     </database>
     <assembly id="8" parent="2" name="Microsoft.SqlServer.Types">
@@ -58,262 +58,265 @@
       <DefaultGroup>1</DefaultGroup>
       <ObjectId>1</ObjectId>
     </filegroup>
-    <role id="10" parent="2" name="public">
+    <role id="10" parent="2" name="##MS_AgentSigningCertificate##">
+      <AuthType>none</AuthType>
+      <ObjectId>6</ObjectId>
+      <Type>certificate-mapped-user</Type>
+    </role>
+    <role id="11" parent="2" name="##MS_PolicyEventProcessingLogin##">
+      <AuthType>instance</AuthType>
+      <DefaultSchema>dbo</DefaultSchema>
+      <ObjectId>5</ObjectId>
+    </role>
+    <role id="12" parent="2" name="INFORMATION_SCHEMA">
+      <AuthType>none</AuthType>
+      <ObjectId>3</ObjectId>
+    </role>
+    <role id="13" parent="2" name="db_accessadmin">
+      <AuthType>none</AuthType>
+      <ObjectId>16385</ObjectId>
+      <Type>database-role</Type>
+      <OwnerId>1</OwnerId>
+    </role>
+    <role id="14" parent="2" name="db_backupoperator">
+      <AuthType>none</AuthType>
+      <ObjectId>16389</ObjectId>
+      <Type>database-role</Type>
+      <OwnerId>1</OwnerId>
+    </role>
+    <role id="15" parent="2" name="db_datareader">
+      <AuthType>none</AuthType>
+      <ObjectId>16390</ObjectId>
+      <Type>database-role</Type>
+      <OwnerId>1</OwnerId>
+    </role>
+    <role id="16" parent="2" name="db_datawriter">
+      <AuthType>none</AuthType>
+      <ObjectId>16391</ObjectId>
+      <Type>database-role</Type>
+      <OwnerId>1</OwnerId>
+    </role>
+    <role id="17" parent="2" name="db_ddladmin">
+      <AuthType>none</AuthType>
+      <ObjectId>16387</ObjectId>
+      <Type>database-role</Type>
+      <OwnerId>1</OwnerId>
+    </role>
+    <role id="18" parent="2" name="db_denydatareader">
+      <AuthType>none</AuthType>
+      <ObjectId>16392</ObjectId>
+      <Type>database-role</Type>
+      <OwnerId>1</OwnerId>
+    </role>
+    <role id="19" parent="2" name="db_denydatawriter">
+      <AuthType>none</AuthType>
+      <ObjectId>16393</ObjectId>
+      <Type>database-role</Type>
+      <OwnerId>1</OwnerId>
+    </role>
+    <role id="20" parent="2" name="db_owner">
+      <AuthType>none</AuthType>
+      <ObjectId>16384</ObjectId>
+      <Type>database-role</Type>
+      <OwnerId>1</OwnerId>
+    </role>
+    <role id="21" parent="2" name="db_securityadmin">
+      <AuthType>none</AuthType>
+      <ObjectId>16386</ObjectId>
+      <Type>database-role</Type>
+      <OwnerId>1</OwnerId>
+    </role>
+    <role id="22" parent="2" name="dbo">
+      <AuthType>instance</AuthType>
+      <DefaultSchema>dbo</DefaultSchema>
+      <ObjectId>1</ObjectId>
+    </role>
+    <role id="23" parent="2" name="guest">
+      <AuthType>none</AuthType>
+      <DefaultSchema>guest</DefaultSchema>
+      <ObjectId>2</ObjectId>
+    </role>
+    <role id="24" parent="2" name="public">
       <AuthType>none</AuthType>
       <ObjectId>0</ObjectId>
       <Type>database-role</Type>
       <OwnerId>1</OwnerId>
     </role>
-    <role id="11" parent="2" name="dbo">
-      <AuthType>instance</AuthType>
-      <DefaultSchema>dbo</DefaultSchema>
-      <ObjectId>1</ObjectId>
-    </role>
-    <role id="12" parent="2" name="guest">
-      <AuthType>none</AuthType>
-      <DefaultSchema>guest</DefaultSchema>
-      <ObjectId>2</ObjectId>
-    </role>
-    <role id="13" parent="2" name="INFORMATION_SCHEMA">
-      <AuthType>none</AuthType>
-      <ObjectId>3</ObjectId>
-    </role>
-    <role id="14" parent="2" name="sys">
+    <role id="25" parent="2" name="sys">
       <AuthType>none</AuthType>
       <ObjectId>4</ObjectId>
     </role>
-    <role id="15" parent="2" name="db_owner">
-      <AuthType>none</AuthType>
-      <ObjectId>16384</ObjectId>
-      <Type>database-role</Type>
-      <OwnerId>1</OwnerId>
-    </role>
-    <role id="16" parent="2" name="db_accessadmin">
-      <AuthType>none</AuthType>
-      <ObjectId>16385</ObjectId>
-      <Type>database-role</Type>
-      <OwnerId>1</OwnerId>
-    </role>
-    <role id="17" parent="2" name="db_securityadmin">
-      <AuthType>none</AuthType>
-      <ObjectId>16386</ObjectId>
-      <Type>database-role</Type>
-      <OwnerId>1</OwnerId>
-    </role>
-    <role id="18" parent="2" name="db_ddladmin">
-      <AuthType>none</AuthType>
-      <ObjectId>16387</ObjectId>
-      <Type>database-role</Type>
-      <OwnerId>1</OwnerId>
-    </role>
-    <role id="19" parent="2" name="db_backupoperator">
-      <AuthType>none</AuthType>
-      <ObjectId>16389</ObjectId>
-      <Type>database-role</Type>
-      <OwnerId>1</OwnerId>
-    </role>
-    <role id="20" parent="2" name="db_datareader">
-      <AuthType>none</AuthType>
-      <ObjectId>16390</ObjectId>
-      <Type>database-role</Type>
-      <OwnerId>1</OwnerId>
-    </role>
-    <role id="21" parent="2" name="db_datawriter">
-      <AuthType>none</AuthType>
-      <ObjectId>16391</ObjectId>
-      <Type>database-role</Type>
-      <OwnerId>1</OwnerId>
-    </role>
-    <role id="22" parent="2" name="db_denydatareader">
-      <AuthType>none</AuthType>
-      <ObjectId>16392</ObjectId>
-      <Type>database-role</Type>
-      <OwnerId>1</OwnerId>
-    </role>
-    <role id="23" parent="2" name="db_denydatawriter">
-      <AuthType>none</AuthType>
-      <ObjectId>16393</ObjectId>
-      <Type>database-role</Type>
-      <OwnerId>1</OwnerId>
-    </role>
-    <schema id="24" parent="2" name="INFORMATION_SCHEMA">
+    <schema id="26" parent="2" name="INFORMATION_SCHEMA">
       <ObjectId>3</ObjectId>
     </schema>
-    <schema id="25" parent="2" name="db_accessadmin">
+    <schema id="27" parent="2" name="db_accessadmin">
       <ObjectId>16385</ObjectId>
     </schema>
-    <schema id="26" parent="2" name="db_backupoperator">
+    <schema id="28" parent="2" name="db_backupoperator">
       <ObjectId>16389</ObjectId>
     </schema>
-    <schema id="27" parent="2" name="db_datareader">
+    <schema id="29" parent="2" name="db_datareader">
       <ObjectId>16390</ObjectId>
     </schema>
-    <schema id="28" parent="2" name="db_datawriter">
+    <schema id="30" parent="2" name="db_datawriter">
       <ObjectId>16391</ObjectId>
     </schema>
-    <schema id="29" parent="2" name="db_ddladmin">
+    <schema id="31" parent="2" name="db_ddladmin">
       <ObjectId>16387</ObjectId>
     </schema>
-    <schema id="30" parent="2" name="db_denydatareader">
+    <schema id="32" parent="2" name="db_denydatareader">
       <ObjectId>16392</ObjectId>
     </schema>
-    <schema id="31" parent="2" name="db_denydatawriter">
+    <schema id="33" parent="2" name="db_denydatawriter">
       <ObjectId>16393</ObjectId>
     </schema>
-    <schema id="32" parent="2" name="db_owner">
+    <schema id="34" parent="2" name="db_owner">
       <ObjectId>16384</ObjectId>
     </schema>
-    <schema id="33" parent="2" name="db_securityadmin">
+    <schema id="35" parent="2" name="db_securityadmin">
       <ObjectId>16386</ObjectId>
     </schema>
-    <schema id="34" parent="2" name="dbo">
-      <AutoIntrospectionLevel>3</AutoIntrospectionLevel>
+    <schema id="36" parent="2" name="dbo">
       <Current>1</Current>
-      <IntrospectionTimestamp>2026-06-06.19:00:23</IntrospectionTimestamp>
-      <LastIntrospectionL1Timestamp>2026-06-06.19:00:23</LastIntrospectionL1Timestamp>
-      <LastIntrospectionL2Timestamp>2026-06-06.19:00:23</LastIntrospectionL2Timestamp>
-      <LastIntrospectionL3Timestamp>2026-06-06.19:00:23</LastIntrospectionL3Timestamp>
-      <LastIntrospectionLevel>3</LastIntrospectionLevel>
-      <LastIntrospectionLocalTimestamp>2026-06-07.00:00:24</LastIntrospectionLocalTimestamp>
       <ObjectId>1</ObjectId>
     </schema>
-    <schema id="35" parent="2" name="guest">
+    <schema id="37" parent="2" name="guest">
       <ObjectId>2</ObjectId>
     </schema>
-    <schema id="36" parent="2" name="sys">
+    <schema id="38" parent="2" name="sys">
       <ObjectId>4</ObjectId>
     </schema>
-    <assembly id="37" parent="3" name="Microsoft.SqlServer.Types">
+    <assembly id="39" parent="6" name="Microsoft.SqlServer.Types">
       <ObjectId>1</ObjectId>
       <Visible>1</Visible>
     </assembly>
-    <filegroup id="38" parent="3" name="PRIMARY">
+    <filegroup id="40" parent="6" name="PRIMARY">
       <DefaultGroup>1</DefaultGroup>
       <ObjectId>1</ObjectId>
     </filegroup>
-    <role id="39" parent="3" name="INFORMATION_SCHEMA">
+    <role id="41" parent="6" name="INFORMATION_SCHEMA">
       <AuthType>none</AuthType>
       <ObjectId>3</ObjectId>
     </role>
-    <role id="40" parent="3" name="db_accessadmin">
+    <role id="42" parent="6" name="db_accessadmin">
       <AuthType>none</AuthType>
       <ObjectId>16385</ObjectId>
       <Type>database-role</Type>
       <OwnerId>1</OwnerId>
     </role>
-    <role id="41" parent="3" name="db_backupoperator">
+    <role id="43" parent="6" name="db_backupoperator">
       <AuthType>none</AuthType>
       <ObjectId>16389</ObjectId>
       <Type>database-role</Type>
       <OwnerId>1</OwnerId>
     </role>
-    <role id="42" parent="3" name="db_datareader">
+    <role id="44" parent="6" name="db_datareader">
       <AuthType>none</AuthType>
       <ObjectId>16390</ObjectId>
       <Type>database-role</Type>
       <OwnerId>1</OwnerId>
     </role>
-    <role id="43" parent="3" name="db_datawriter">
+    <role id="45" parent="6" name="db_datawriter">
       <AuthType>none</AuthType>
       <ObjectId>16391</ObjectId>
       <Type>database-role</Type>
       <OwnerId>1</OwnerId>
     </role>
-    <role id="44" parent="3" name="db_ddladmin">
+    <role id="46" parent="6" name="db_ddladmin">
       <AuthType>none</AuthType>
       <ObjectId>16387</ObjectId>
       <Type>database-role</Type>
       <OwnerId>1</OwnerId>
     </role>
-    <role id="45" parent="3" name="db_denydatareader">
+    <role id="47" parent="6" name="db_denydatareader">
       <AuthType>none</AuthType>
       <ObjectId>16392</ObjectId>
       <Type>database-role</Type>
       <OwnerId>1</OwnerId>
     </role>
-    <role id="46" parent="3" name="db_denydatawriter">
+    <role id="48" parent="6" name="db_denydatawriter">
       <AuthType>none</AuthType>
       <ObjectId>16393</ObjectId>
       <Type>database-role</Type>
       <OwnerId>1</OwnerId>
     </role>
-    <role id="47" parent="3" name="db_owner">
+    <role id="49" parent="6" name="db_owner">
       <AuthType>none</AuthType>
       <ObjectId>16384</ObjectId>
       <Type>database-role</Type>
       <OwnerId>1</OwnerId>
     </role>
-    <role id="48" parent="3" name="db_securityadmin">
+    <role id="50" parent="6" name="db_securityadmin">
       <AuthType>none</AuthType>
       <ObjectId>16386</ObjectId>
       <Type>database-role</Type>
       <OwnerId>1</OwnerId>
     </role>
-    <role id="49" parent="3" name="dbo">
+    <role id="51" parent="6" name="dbo">
       <AuthType>instance</AuthType>
       <DefaultSchema>dbo</DefaultSchema>
       <ObjectId>1</ObjectId>
     </role>
-    <role id="50" parent="3" name="guest">
+    <role id="52" parent="6" name="guest">
       <AuthType>none</AuthType>
       <DefaultSchema>guest</DefaultSchema>
       <ObjectId>2</ObjectId>
     </role>
-    <role id="51" parent="3" name="public">
+    <role id="53" parent="6" name="public">
       <AuthType>none</AuthType>
       <ObjectId>0</ObjectId>
       <Type>database-role</Type>
       <OwnerId>1</OwnerId>
     </role>
-    <role id="52" parent="3" name="sys">
+    <role id="54" parent="6" name="sys">
       <AuthType>none</AuthType>
       <ObjectId>4</ObjectId>
     </role>
-    <schema id="53" parent="3" name="INFORMATION_SCHEMA">
+    <schema id="55" parent="6" name="INFORMATION_SCHEMA">
       <ObjectId>3</ObjectId>
     </schema>
-    <schema id="54" parent="3" name="db_accessadmin">
+    <schema id="56" parent="6" name="db_accessadmin">
       <ObjectId>16385</ObjectId>
     </schema>
-    <schema id="55" parent="3" name="db_backupoperator">
+    <schema id="57" parent="6" name="db_backupoperator">
       <ObjectId>16389</ObjectId>
     </schema>
-    <schema id="56" parent="3" name="db_datareader">
+    <schema id="58" parent="6" name="db_datareader">
       <ObjectId>16390</ObjectId>
     </schema>
-    <schema id="57" parent="3" name="db_datawriter">
+    <schema id="59" parent="6" name="db_datawriter">
       <ObjectId>16391</ObjectId>
     </schema>
-    <schema id="58" parent="3" name="db_ddladmin">
+    <schema id="60" parent="6" name="db_ddladmin">
       <ObjectId>16387</ObjectId>
     </schema>
-    <schema id="59" parent="3" name="db_denydatareader">
+    <schema id="61" parent="6" name="db_denydatareader">
       <ObjectId>16392</ObjectId>
     </schema>
-    <schema id="60" parent="3" name="db_denydatawriter">
+    <schema id="62" parent="6" name="db_denydatawriter">
       <ObjectId>16393</ObjectId>
     </schema>
-    <schema id="61" parent="3" name="db_owner">
+    <schema id="63" parent="6" name="db_owner">
       <ObjectId>16384</ObjectId>
     </schema>
-    <schema id="62" parent="3" name="db_securityadmin">
+    <schema id="64" parent="6" name="db_securityadmin">
       <ObjectId>16386</ObjectId>
     </schema>
-    <schema id="63" parent="3" name="dbo">
+    <schema id="65" parent="6" name="dbo">
       <AutoIntrospectionLevel>3</AutoIntrospectionLevel>
       <Current>1</Current>
-      <IntrospectionTimestamp>2026-06-04.18:43:48</IntrospectionTimestamp>
-      <LastIntrospectionL1Timestamp>2026-06-04.18:43:48</LastIntrospectionL1Timestamp>
-      <LastIntrospectionL2Timestamp>2026-06-04.18:43:48</LastIntrospectionL2Timestamp>
-      <LastIntrospectionL3Timestamp>2026-06-04.18:43:48</LastIntrospectionL3Timestamp>
+      <IntrospectionTimestamp>2026-06-10.12:33:32</IntrospectionTimestamp>
+      <LastIntrospectionL1Timestamp>2026-06-10.12:33:32</LastIntrospectionL1Timestamp>
+      <LastIntrospectionL2Timestamp>2026-06-10.12:33:32</LastIntrospectionL2Timestamp>
+      <LastIntrospectionL3Timestamp>2026-06-10.12:33:32</LastIntrospectionL3Timestamp>
       <LastIntrospectionLevel>3</LastIntrospectionLevel>
-      <LastIntrospectionLocalTimestamp>2026-06-04.23:43:48</LastIntrospectionLocalTimestamp>
+      <LastIntrospectionLocalTimestamp>2026-06-10.17:33:33</LastIntrospectionLocalTimestamp>
       <ObjectId>1</ObjectId>
     </schema>
-    <schema id="64" parent="3" name="guest">
+    <schema id="66" parent="6" name="guest">
       <ObjectId>2</ObjectId>
     </schema>
-    <schema id="65" parent="3" name="schema_name">
+    <schema id="67" parent="6" name="schema_name">
       <AutoIntrospectionLevel>3</AutoIntrospectionLevel>
       <IntrospectionTimestamp>2026-06-04.12:47:36</IntrospectionTimestamp>
       <LastIntrospectionL1Timestamp>2026-06-04.12:47:36</LastIntrospectionL1Timestamp>
@@ -323,143 +326,140 @@
       <LastIntrospectionLocalTimestamp>2026-06-04.17:47:37</LastIntrospectionLocalTimestamp>
       <ObjectId>5</ObjectId>
     </schema>
-    <schema id="66" parent="3" name="sys">
+    <schema id="68" parent="6" name="sys">
       <ObjectId>4</ObjectId>
     </schema>
-    <assembly id="67" parent="4" name="Microsoft.SqlServer.Types">
+    <assembly id="69" parent="7" name="Microsoft.SqlServer.Types">
       <ObjectId>1</ObjectId>
       <Visible>1</Visible>
     </assembly>
-    <filegroup id="68" parent="4" name="PRIMARY">
+    <filegroup id="70" parent="7" name="PRIMARY">
       <DefaultGroup>1</DefaultGroup>
       <ObjectId>1</ObjectId>
     </filegroup>
-    <role id="69" parent="4" name="##MS_AgentSigningCertificate##">
-      <AuthType>none</AuthType>
-      <ObjectId>6</ObjectId>
-      <Type>certificate-mapped-user</Type>
-    </role>
-    <role id="70" parent="4" name="##MS_PolicyEventProcessingLogin##">
-      <AuthType>instance</AuthType>
-      <DefaultSchema>dbo</DefaultSchema>
-      <ObjectId>5</ObjectId>
-    </role>
-    <role id="71" parent="4" name="INFORMATION_SCHEMA">
+    <role id="71" parent="7" name="INFORMATION_SCHEMA">
       <AuthType>none</AuthType>
       <ObjectId>3</ObjectId>
     </role>
-    <role id="72" parent="4" name="db_accessadmin">
+    <role id="72" parent="7" name="db_accessadmin">
       <AuthType>none</AuthType>
       <ObjectId>16385</ObjectId>
       <Type>database-role</Type>
       <OwnerId>1</OwnerId>
     </role>
-    <role id="73" parent="4" name="db_backupoperator">
+    <role id="73" parent="7" name="db_backupoperator">
       <AuthType>none</AuthType>
       <ObjectId>16389</ObjectId>
       <Type>database-role</Type>
       <OwnerId>1</OwnerId>
     </role>
-    <role id="74" parent="4" name="db_datareader">
+    <role id="74" parent="7" name="db_datareader">
       <AuthType>none</AuthType>
       <ObjectId>16390</ObjectId>
       <Type>database-role</Type>
       <OwnerId>1</OwnerId>
     </role>
-    <role id="75" parent="4" name="db_datawriter">
+    <role id="75" parent="7" name="db_datawriter">
       <AuthType>none</AuthType>
       <ObjectId>16391</ObjectId>
       <Type>database-role</Type>
       <OwnerId>1</OwnerId>
     </role>
-    <role id="76" parent="4" name="db_ddladmin">
+    <role id="76" parent="7" name="db_ddladmin">
       <AuthType>none</AuthType>
       <ObjectId>16387</ObjectId>
       <Type>database-role</Type>
       <OwnerId>1</OwnerId>
     </role>
-    <role id="77" parent="4" name="db_denydatareader">
+    <role id="77" parent="7" name="db_denydatareader">
       <AuthType>none</AuthType>
       <ObjectId>16392</ObjectId>
       <Type>database-role</Type>
       <OwnerId>1</OwnerId>
     </role>
-    <role id="78" parent="4" name="db_denydatawriter">
+    <role id="78" parent="7" name="db_denydatawriter">
       <AuthType>none</AuthType>
       <ObjectId>16393</ObjectId>
       <Type>database-role</Type>
       <OwnerId>1</OwnerId>
     </role>
-    <role id="79" parent="4" name="db_owner">
+    <role id="79" parent="7" name="db_owner">
       <AuthType>none</AuthType>
       <ObjectId>16384</ObjectId>
       <Type>database-role</Type>
       <OwnerId>1</OwnerId>
     </role>
-    <role id="80" parent="4" name="db_securityadmin">
+    <role id="80" parent="7" name="db_securityadmin">
       <AuthType>none</AuthType>
       <ObjectId>16386</ObjectId>
       <Type>database-role</Type>
       <OwnerId>1</OwnerId>
     </role>
-    <role id="81" parent="4" name="dbo">
+    <role id="81" parent="7" name="dbo">
       <AuthType>instance</AuthType>
       <DefaultSchema>dbo</DefaultSchema>
       <ObjectId>1</ObjectId>
     </role>
-    <role id="82" parent="4" name="guest">
+    <role id="82" parent="7" name="guest">
       <AuthType>none</AuthType>
       <DefaultSchema>guest</DefaultSchema>
       <ObjectId>2</ObjectId>
     </role>
-    <role id="83" parent="4" name="public">
+    <role id="83" parent="7" name="public">
       <AuthType>none</AuthType>
       <ObjectId>0</ObjectId>
       <Type>database-role</Type>
       <OwnerId>1</OwnerId>
     </role>
-    <role id="84" parent="4" name="sys">
+    <role id="84" parent="7" name="sys">
       <AuthType>none</AuthType>
       <ObjectId>4</ObjectId>
     </role>
-    <schema id="85" parent="4" name="INFORMATION_SCHEMA">
+    <schema id="85" parent="7" name="INFORMATION_SCHEMA">
       <ObjectId>3</ObjectId>
     </schema>
-    <schema id="86" parent="4" name="db_accessadmin">
+    <schema id="86" parent="7" name="db_accessadmin">
       <ObjectId>16385</ObjectId>
     </schema>
-    <schema id="87" parent="4" name="db_backupoperator">
+    <schema id="87" parent="7" name="db_backupoperator">
       <ObjectId>16389</ObjectId>
     </schema>
-    <schema id="88" parent="4" name="db_datareader">
+    <schema id="88" parent="7" name="db_datareader">
       <ObjectId>16390</ObjectId>
     </schema>
-    <schema id="89" parent="4" name="db_datawriter">
+    <schema id="89" parent="7" name="db_datawriter">
       <ObjectId>16391</ObjectId>
     </schema>
-    <schema id="90" parent="4" name="db_ddladmin">
+    <schema id="90" parent="7" name="db_ddladmin">
       <ObjectId>16387</ObjectId>
     </schema>
-    <schema id="91" parent="4" name="db_denydatareader">
+    <schema id="91" parent="7" name="db_denydatareader">
       <ObjectId>16392</ObjectId>
     </schema>
-    <schema id="92" parent="4" name="db_denydatawriter">
+    <schema id="92" parent="7" name="db_denydatawriter">
       <ObjectId>16393</ObjectId>
     </schema>
-    <schema id="93" parent="4" name="db_owner">
+    <schema id="93" parent="7" name="db_owner">
       <ObjectId>16384</ObjectId>
     </schema>
-    <schema id="94" parent="4" name="db_securityadmin">
+    <schema id="94" parent="7" name="db_securityadmin">
       <ObjectId>16386</ObjectId>
     </schema>
-    <schema id="95" parent="4" name="dbo">
+    <schema id="95" parent="7" name="dbo">
+      <AutoIntrospectionLevel>3</AutoIntrospectionLevel>
       <Current>1</Current>
+      <IntrospectionTimestamp>2026-06-09.12:53:39</IntrospectionTimestamp>
+      <LastIntrospectionL1Timestamp>2026-06-09.12:53:39</LastIntrospectionL1Timestamp>
+      <LastIntrospectionL2Timestamp>2026-06-09.12:53:39</LastIntrospectionL2Timestamp>
+      <LastIntrospectionL3Timestamp>2026-06-09.12:53:39</LastIntrospectionL3Timestamp>
+      <LastIntrospectionLevel>3</LastIntrospectionLevel>
+      <LastIntrospectionLocalTimestamp>2026-06-09.17:53:41</LastIntrospectionLocalTimestamp>
       <ObjectId>1</ObjectId>
     </schema>
-    <schema id="96" parent="4" name="guest">
+    <schema id="96" parent="7" name="guest">
       <ObjectId>2</ObjectId>
     </schema>
-    <schema id="97" parent="4" name="sys">
+    <schema id="97" parent="7" name="sys">
       <ObjectId>4</ObjectId>
     </schema>
   </database-model>
